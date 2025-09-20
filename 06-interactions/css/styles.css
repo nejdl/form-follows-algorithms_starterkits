@@ -1,0 +1,61 @@
+:root {
+  --radius: 30px;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: white;
+}
+
+main {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* HEADING */
+h1 {
+  margin: 0;
+  border: 1px solid black;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: var(--radius);
+}
+
+/* BUTTONS */
+.buttons {
+  margin: 10px;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* TEXT */
+.text {
+  transition: opacity 0.3s ease;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+/* CIRCLE */
+#circle {
+  height: 50px;
+  width: 50px;
+  border-radius: var(--radius);
+  background-color: white;
+  mix-blend-mode: difference;
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+@media screen and (hover: none) {
+  #circle {
+    display: none;
+  }
+}

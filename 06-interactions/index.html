@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+  <title>Interaction</title>
+  <meta name="description" content="Interaction" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- <button onclick="alert('Hello!')">Click me!</button> -->
+  <main>
+    <h1>Interaction</h1>
+    <!-- BUTTONS -->
+    <div class="buttons">
+      <button id="button-1">Click me!</button>
+      <button id="button-2">Click me again!</button>
+      <button id="button-3">Don’t click me!</button>
+    </div>
+    <!-- COUNTER -->
+    <code>
+        <span id="clickingCounter">0</span>
+        times clicked
+      </code>
+    <!-- TEXT -->
+    <p class="text" id="text-1">
+      Human–computer interaction is the process through which people operate and engage with computer systems.
+      This incorporates the design and the use of computer technology, and focuses on the interfaces between people
+      (users)
+      and computers.
+    </p>
+    <p class="text" id="text-2">
+      Humans interact with computers in many ways, and the interface between the two is crucial to facilitating this
+      interaction. On the web, common interactions include click, keydown, mousemove, scroll and others.
+    </p>
+
+    <!-- SLIDER -->
+    <div>
+      <label for="radiusInput">Radius:</label>
+      <input type="range" id="radiusInput" min="0" max="30" value="30" />
+      <span id="radiusValue">30</span>px
+    </div>
+
+    <!-- CIRCLE -->
+    <div id="circle"></div>
+  </main>
+  <script src="./js/main.js"></script>
+  <!-- <script>
+      console.log('hi')
+    </script> -->
+</body>
+</html>

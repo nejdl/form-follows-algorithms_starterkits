@@ -1,0 +1,96 @@
+body {
+  font-family: sans-serif;
+  background: tomato;
+  color: blue;
+}
+
+h1 {
+  font-weight: normal !important;
+  font-size: 60px;
+  margin: 0 0 1rem 0;
+}
+
+.text {
+  font-size: 30px;
+  background: blue;
+  border-radius: 50px;
+  color: white;
+  padding: 20px;
+  margin: 20px;
+  width: 150px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#transition {
+  opacity: 1;
+}
+
+#transition:hover {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+#blur:hover {
+  animation: blur 3s ease-in-out infinite alternate;
+}
+
+@keyframes blur {
+  0% {
+    filter: blur(0);
+  }
+  100% {
+    filter: blur(50px);
+  }
+}
+
+#skew:hover {
+  animation: stretch 0.5s ease-in-out 3 alternate forwards;
+}
+
+@keyframes stretch {
+  0% {
+    transform: skewX(0deg);
+  }
+  100% {
+    transform: skewX(50deg);
+  }
+}
+
+#grow:hover {
+  animation: scale 3s ease-in-out infinite alternate;
+}
+
+@keyframes scale {
+  0% {
+    width: 150px;
+    transform: scale(1);
+  }
+  100% {
+    width: 300px;
+    transform: scale(1.5);
+  }
+}
+
+#move {
+  animation: move 3s ease infinite alternate;
+  animation-play-state: paused;
+}
+
+#move:hover {
+  animation-play-state: running;
+}
+
+@keyframes move {
+  0% {
+    margin-left: -50px;
+  }
+  100% {
+    margin-left: 50px;
+  }
+}
