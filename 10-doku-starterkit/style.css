@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+html,
+body {
+  font-size: 16px;
+  margin: 0;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+@media screen and (max-width: 500px) {
+  html,
+  body {
+    font-size: 12px;
+  }
+}
+
+body {
+  padding: 10px;
+  padding-bottom: 20px;
+}
+
+/* TEXT */
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: 3rem;
+}
+
+h2 {
+  text-transform: uppercase;
+  font-size: 2.5rem;
+}
+
+h3 {
+  text-transform: uppercase;
+  font-size: 2rem;
+}
+
+p {
+  max-width: 55ch;
+  font-size: 1.5rem;
+  padding-right: 5px;
+  padding-bottom: 30px;
+}
+
+.intro {
+  font-size: 1.75rem;
+  padding-bottom: 50px;
+}
+
+/* OVERVIEW */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.session {
+  flex: 1 1 50%;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  padding-bottom: 10px;
+}
+
+@media screen and (max-width: 500px) {
+  .container {
+    flex-direction: column;
+  }
+  .session {
+    flex: 1 1 auto;
+  }
+}
+
+.session:hover {
+  opacity: 0.7;
+}
+
+/* session thumbnail */
+.session--image {
+  background-color: rgb(153, 0, 255);
+  height: 100%;
+  overflow: hidden;
+}
+
+.session--image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.session--title {
+  font-size: 1rem;
+  padding: 2px 5px 2px 0px;
+  text-transform: uppercase;
+}
+
+/* FOOTER */
+footer {
+  position: fixed;
+  width: 100%;
+  margin: 0;
+  padding: 5px 10px;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.footer--item {
+  font-size: 0.8rem;
+  max-width: 50%;
+  text-align: right;
+}
+
+footer a {
+  color: rgb(153, 0, 255);
+  text-decoration: none;
+}
+
+footer a:hover {
+  opacity: 0.7;
+}
+
+/* PAGE LAYOUT */
+.two-side-container {
+  display: flex;
+}
+
+.left-side,
+.right-side {
+  flex: 1 0 50%;
+}
+.right-side {
+  padding-bottom: 30px;
+}
+
+@media screen and (max-width: 500px) {
+  .two-side-container {
+    flex-direction: column;
+  }
+
+  .left-side,
+  .right-side {
+    flex: 1 0 100%;
+  }
+}
+.two-side-container img {
+  width: 100%;
+  margin: 0;
+  display: block;
+}
+
+.caption {
+  font-size: 0.8rem;
+  padding: 2px 0;
+}
